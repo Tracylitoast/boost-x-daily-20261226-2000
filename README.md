@@ -17,10 +17,10 @@ liked from the same account.
 
 | # | Quote post by @Tracy_TTTli | Quoted @makefunai post |
 |---|---|---|
-| 1 | https://x.com/Tracy_TTTli/status/2137107718934872175 | https://x.com/makefunai/status/2137005479150817315 |
-| 2 | https://x.com/Tracy_TTTli/status/2137107788199600188 | https://x.com/makefunai/status/2137005203423195405 |
-| 3 | https://x.com/Tracy_TTTli/status/2137107850979836387 | https://x.com/makefunai/status/2136913966474248317 |
-| 4 | https://x.com/Tracy_TTTli/status/2137107940519903528 | https://x.com/makefunai/status/2136913656538489252 |
+| 1 | https://x.com/Tracy_TTTli/status/2137107718934872175 | https://x.com/makefunai/status/2137005479901679721 |
+| 2 | https://x.com/Tracy_TTTli/status/2137107788199600188 | https://x.com/makefunai/status/2137005203589406988 |
+| 3 | https://x.com/Tracy_TTTli/status/2137107850979836387 | https://x.com/makefunai/status/2136913966940979525 |
+| 4 | https://x.com/Tracy_TTTli/status/2137107940519903528 | https://x.com/makefunai/status/2136913656755486731 |
 
 ## Files
 
